@@ -1,0 +1,21 @@
+{
+  "name": "diaoyang",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "叼羊马术对抗模拟：按马和骑手的真实本事计算速度、转弯、体力、挤撞与传抢",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "tsx scripts/smoke.ts"
+  },
+  "dependencies": {
+    "pixi.js": "^7.1.4"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
